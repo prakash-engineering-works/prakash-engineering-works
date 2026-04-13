@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prakash Engineering Works</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#f5f7fa;color:#333}
+header{background:#0b3d91;color:#fff;padding:20px 40px;display:flex;justify-content:space-between;align-items:center}
+header h1{margin:0;font-size:22px}
+nav a{color:#fff;margin-left:20px;text-decoration:none;font-size:14px}
+.hero{background:url('images/hero.jpg') center/cover no-repeat;height:400px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+.hero h2{font-size:40px;margin:0;background:rgba(0,0,0,0.5);padding:20px;border-radius:10px}
+section{padding:60px 20px}
+.container{max-width:1100px;margin:auto}
+h2{text-align:center;color:#0b3d91;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#fff;padding:15px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);text-align:center}
+.card img{width:100%;border-radius:10px}
+.card p{margin-top:10px;font-weight:500}
+.highlight{background:#0b3d91;color:#fff;text-align:center;padding:40px}
+.highlight h3{margin:0;font-size:28px}
+form{display:flex;flex-direction:column;gap:10px}
+input,textarea{padding:10px;border:1px solid #ccc;border-radius:6px}
+button{background:#0b3d91;color:#fff;padding:10px;border:none;border-radius:6px;cursor:pointer}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 10px rgba(0,0,0,0.3)}
+footer{background:#111;color:#bbb;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>PRAKASH ENGINEERING WORKS</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#machinery">Machinery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Precision Engineering Since 1986</h2>
+</div>
+
+<section id="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p style="text-align:center;max-width:800px;margin:auto">Prakash Engineering Works is an ISO 9001:2015 certified company specializing in high-precision turned components using advanced CNC Swiss Turn technology.</p>
+  </div>
+</section>
+
+<div class="highlight">
+  <h3>Advanced CNC Technology | Trusted by Industry Leaders</h3>
+</div>
+
+<section id="products">
+  <div class="container">
+    <h2>Our Products</h2>
+    <div class="grid">
+      <div class="card"><img src="images/product1.jpg"><p>Precision Turned Components</p></div>
+      <div class="card"><img src="images/product2.jpg"><p>Hydraulic Cylinders</p></div>
+      <div class="card"><img src="images/product3.jpg"><p>Scissor Lifts</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="machinery">
+  <div class="container">
+    <h2>Our Machinery</h2>
+    <div class="grid">
+      <div class="card"><img src="images/machine1.jpg"><p>CNC Sliding Head Machines</p></div>
+      <div class="card"><img src="images/machine2.jpg"><p>CNC Turning Centers</p></div>
+      <div class="card"><img src="images/machine3.jpg"><p>Grinding Machines</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact & Inquiry</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Send Inquiry</h3>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <input type="tel" placeholder="Your Phone">
+          <textarea rows="4" placeholder="Your Requirement"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Contact Details</h3>
+        <p><strong>Email:</strong> prakenggworks@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9845098486</p>
+        <p><strong>Address:</strong> B44, 2nd Cross, 3rd Stage, Maruthi Nagar, Peenya, Bengaluru, Karnataka 560058</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/919845098486" target="_blank">WhatsApp</a>
+
+<footer>
+  <p>© 2026 Prakash Engineering Works | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
